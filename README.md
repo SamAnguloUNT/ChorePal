@@ -7,6 +7,8 @@ Parents create chores and rewards. Children complete chores, take a photo as pro
 coins, which they spend on rewards their parents set up. An AI photo check helps parents
 review submissions, and Pal, the ChorePal clipboard mascot, cheers children on.
 
+**GitHub repository:** https://github.com/SamAnguloUNT/ChorePal
+
 ## Team Information
 
 **Team Name:** Eagles
@@ -31,8 +33,13 @@ What each team member worked on is listed in [CONTRIBUTIONS.md](CONTRIBUTIONS.md
    ```bash
    npm install
    ```
-2. Copy `.env.example` to `.env`, then replace `your_gemini_api_key_here` with a Gemini API key.
-   This key powers the AI photo check.
+2. Copy `.env.example` to `.env`, then fill in the values:
+   - `EXPO_PUBLIC_GEMINI_API_KEY`: a Google Gemini API key. This key powers the AI photo check.
+   - `EXPO_PUBLIC_FIREBASE_*`: your Firebase project settings (Firebase console → Project settings →
+     Your apps → Web app). Firestore, Storage and Email/Password Authentication must be enabled.
+
+   No keys are included in this repository or submission. Ask the team for the `.env` values,
+   or connect the app to your own Firebase project.
 3. Start the app:
    ```bash
    npx expo start
@@ -78,7 +85,7 @@ ChorePal/
 ├── manual-privacy-section.md   Privacy section of the manual
 ├── app.json             App name, icons and Expo settings
 ├── package.json         Dependencies and run commands
-└── .env.example         Template for the API key file
+└── .env.example         Template for the API keys and Firebase settings (.env)
 ```
 
 ### `app/`: screens

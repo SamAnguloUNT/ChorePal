@@ -4,13 +4,14 @@ import { getReactNativePersistence, initializeAuth } from 'firebase/auth';
 import { getFirestore } from 'firebase/firestore';
 import { getStorage } from 'firebase/storage';
 
+// Firebase settings are read from the .env file (see .env.example).
 const firebaseConfig = {
-  apiKey: "AIzaSyDJZ3aUrjy2PGPX0tcveJdnea_XBtyzLcA",
-  authDomain: "chorepal-f8122.firebaseapp.com",
-  projectId: "chorepal-f8122",
-  storageBucket: "chorepal-f8122.firebasestorage.app",
-  messagingSenderId: "250248400564",
-  appId: "1:250248400564:web:54fa24f0624e741706d1e1"
+  apiKey: process.env.EXPO_PUBLIC_FIREBASE_API_KEY,
+  authDomain: process.env.EXPO_PUBLIC_FIREBASE_AUTH_DOMAIN,
+  projectId: process.env.EXPO_PUBLIC_FIREBASE_PROJECT_ID,
+  storageBucket: process.env.EXPO_PUBLIC_FIREBASE_STORAGE_BUCKET,
+  messagingSenderId: process.env.EXPO_PUBLIC_FIREBASE_MESSAGING_SENDER_ID,
+  appId: process.env.EXPO_PUBLIC_FIREBASE_APP_ID,
 };
 
 const app = initializeApp(firebaseConfig);
